@@ -1,0 +1,259 @@
+[
+    {
+        "prompt": "A cute puppy wearing glasses reading a book at a study desk with a lamp, coffee mug, and a pencil.",
+        "local_prompts": [
+            "puppy",
+            "glasses",
+            "a book",
+            "a lamp",
+            "coffee mug",
+            "a pencil"
+        ],
+        "boxes": [
+            [
+                0.1852,
+                0.3518,
+                0.5369,
+                0.7793
+            ],
+            [
+                0.2582,
+                0.4925,
+                0.4557,
+                0.5602
+            ],
+            [
+                0.2740,
+                0.6623,
+                0.5030,
+                0.7916
+            ],
+            [
+                0.7186,
+                0.2931,
+                0.9719,
+                0.8671
+            ],
+            [
+                0.6603,
+                0.6816,
+                0.7848,
+                0.8426
+            ],
+            [
+                0.0299,
+                0.7864,
+                0.1469,
+                0.8533
+            ]
+        ],
+        "seed": 0
+    },
+    {
+        "prompt": "A dining table with sushi, pizza, salad bowl, wine glasses, and a candle.",
+        "local_prompts": [
+            "sushi",
+            "pizza",
+            "salad bowl",
+            "wine glass",
+            "wine glass",
+            "a candle"
+        ],
+        "boxes": [
+            [
+                0.5856,
+                0.4682,
+                0.94,
+                0.7009
+            ],
+            [
+                0.0797,
+                0.5602,
+                0.5288,
+                0.8848
+            ],
+            [
+                0.6965,
+                0.2598,
+                0.9698,
+                0.4628
+            ],
+            [
+                0.0093,
+                0.1733,
+                0.2149,
+                0.5331
+            ],
+            [
+                0.1933,
+                0.1137,
+                0.3719,
+                0.4709
+            ],
+            [
+                0.5234,
+                0.1489,
+                0.6749,
+                0.3816
+            ]
+        ],
+        "seed": 6
+    },
+    {
+        "prompt": "Einstein and Iron Man are having a conversation in front of a blackboard, with a desk holding books and a clock on the wall.",
+        "local_prompts": [
+            "Einstein",
+            "Iron Man",
+            "a blackboard",
+            "books",
+            "a clock",
+            "desk"
+        ],
+        "boxes": [
+            [
+                0.095703125,
+                0.34765625,
+                0.375,
+                0.857421875
+            ],
+            [
+                0.63671875,
+                0.345703125,
+                0.9296875,
+                0.857421875
+            ],
+            [
+                0.03125,
+                0.18359375,
+                0.79296875,
+                0.65234375
+            ],
+            [
+                0.390625,
+                0.693359375,
+                0.626953125,
+                0.908203125
+            ],
+            [
+                0.796875,
+                0.1015625,
+                1.0,
+                0.3203125
+            ],
+            [
+                0.0234375,
+                0.853515625,
+                0.974609375,
+                1.0
+            ]
+        ],
+        "seed": 7
+    },
+    {
+        "prompt": "Modern living room with a sofa, television, coffee table, vase with flowers, a cat sleeping and toy car.",
+        "local_prompts": [
+            "sofa",
+            "television",
+            "coffee table",
+            "a vase with flowers",
+            "a sleeping cat",
+            "a toy car"
+        ],
+        "boxes": [
+            [
+                0.00,
+                0.5738,
+                0.5205,
+                0.8502
+            ],
+            [
+                0.6262,
+                0.3762,
+                0.9969,
+                0.644
+            ],
+            [
+                0.4051,
+                0.709,
+                0.7013,
+                0.8958
+            ],
+            [
+                0.5479,
+                0.5647,
+                0.6436,
+                0.7333
+            ],
+            [
+                0.1499,
+                0.8745,
+                0.3383,
+                0.9748
+            ],
+            [
+                0.7666,
+                0.7135,
+                0.955,
+                0.8472
+            ]
+        ],
+        "seed": 0
+    },
+    {
+        "prompt": "A dining table with two apples, a bunch of bananas, a bunch of grapes and two oranges",
+        "local_prompts": [
+            "dining table",
+            "an apple",
+            "an apple",
+            "an orange",
+            "an orange",
+            "a bunch of bananas",
+            "a bunch of grapes"
+        ],
+        "boxes": [
+            [
+                0.0,
+                0.3885,
+                1.0,
+                1.0
+            ],
+            [
+                0.2745,
+                0.7576,
+                0.4643,
+                0.9505
+            ],
+            [
+                0.0745,
+                0.7576,
+                0.2643,
+                0.9505
+            ],
+            [
+                0.8228,
+                0.7333,
+                0.9853,
+                0.9049
+            ],
+            [
+                0.6228,
+                0.7333,
+                0.7853,
+                0.9049
+            ],
+            [
+                0.0557,
+                0.428,
+                0.4004,
+                0.7444
+            ],
+            [
+                0.5843,
+                0.4827,
+                0.8684,
+                0.6968
+            ]
+        ],
+        "seed": 0
+    }
+]
